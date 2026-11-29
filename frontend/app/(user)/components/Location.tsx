@@ -20,6 +20,7 @@ export function Location() {
           <p>Take a little time for yourself in our calm, light-filled studio.</p>
           <div className="address">
             <strong>Sundas Beauty Parlour</strong>
+            <span>Head — Naseem Akhtar</span>
             <span>Dastgir Colony</span>
             <span>Street No. 1, House No. 1</span>
             <span>Rahim Yar Khan, Punjab, Pakistan</span>
@@ -45,7 +46,7 @@ export function Location() {
         </div>
       </div>
       <footer className="footer section-shell">
-        <span>Sundas Beauty Parlour</span>
+        <span>Sundas Beauty Parlour · Head: Naseem Akhtar</span>
         <span>Made for your glow · © 2026</span>
         <a href={process.env.NEXT_PUBLIC_INSTAGRAM_URL || '#'} target="_blank" rel="noreferrer">
           Instagram ↗
