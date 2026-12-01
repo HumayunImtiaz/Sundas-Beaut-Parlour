@@ -45,13 +45,6 @@ export function Location() {
           />
         </div>
       </div>
-      <footer className="footer section-shell">
-        <span>Sundas Beauty Parlour · Head: Naseem Akhtar</span>
-        <span>Made for your glow · © 2026</span>
-        <a href={process.env.NEXT_PUBLIC_INSTAGRAM_URL || '#'} target="_blank" rel="noreferrer">
-          Instagram ↗
-        </a>
-      </footer>
     </section>
   );
 }
