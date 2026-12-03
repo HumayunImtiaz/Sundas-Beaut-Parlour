@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Navbar } from '../../components/Navbar';
 import { ProductDetailOrder } from '../../components/ProductDetail';
+import { ProductImageZoom } from '../../components/ProductImageZoom';
 import { WhatsAppButton } from '../../components/WhatsAppButton';
 import { getProductBySlug } from '@/lib/catalog';
 
@@ -26,7 +26,11 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
       <section className="product-detail section-shell">
         <Link className="back-link" href="/products">← Back to all products</Link>
         <div className="product-detail-content">
-          <div className="product-detail-image reveal">{product.image?.url ? <Image src={product.image.url} alt={product.name} fill priority sizes="(max-width: 800px) 100vw, 55vw" /> : <div className="service-image" aria-hidden="true" />}</div>
+          {product.image?.url ? (
+            <ProductImageZoom imageUrl={product.image.url} productName={product.name} />
+          ) : (
+            <div className="product-detail-image reveal"><div className="service-image" aria-hidden="true" /></div>
+          )}
           <div className="product-detail-copy reveal" style={{ '--delay': '120ms' } as React.CSSProperties}>
             <p className="eyebrow">Home remedy</p>
             <h1>{product.name}</h1>

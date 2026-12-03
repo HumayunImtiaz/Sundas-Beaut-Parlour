@@ -13,7 +13,7 @@ export function Hero() {
         <p className="hero-copy">Thoughtful hair, skins and makeup artistry for the moments.</p>
         <a className="button button-gold bg-gradient-gold" href={getWhatsAppLink('Hello Sundas Beauty Parlour, I would like to book a visit.')}>Book on WhatsApp <span aria-hidden="true">↗</span></a>
       </div>
-      <div className="hero-note">Est. 2014 <span /> Lahore</div>
+      <div className="hero-note">Est. 2000 <span /> Rahim Yar Khan</div>
       <a className="scroll-cue" href="#about">Scroll to discover <span aria-hidden="true">↓</span></a>
     </section>
   );
